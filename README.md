@@ -12,7 +12,7 @@
   <a href="mailto:siddiqahrais@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
-  <a href="https://github.com/Siddiq-Ahrais">
+  <a href="https://ahmadraisulsiddiq.vercel.app" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-101010?style=for-the-badge&logo=About.me&logoColor=white"/>
   </a>
 </div>
