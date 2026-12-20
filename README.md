@@ -31,15 +31,15 @@ I build games and practical apps for everyday tasks, from tracking sales to repo
 ### GitHub activity
 
 <div align="center">
-  <img src="https://githubstat-delta.vercel.app/api?username=Siddiq-Ahrais&amp;show_icons=true&amp;count_private=true&amp;hide_border=true&amp;hide_title=true&amp;bg_color=161B22&amp;text_color=F0F3F6&amp;title_color=FF6876&amp;icon_color=FF4B5C&amp;ring_color=FF4B5C&amp;card_width=650&amp;v=2" alt="GitHub stars, commits, pull requests, issues, contributions and rank" />
+  <img src="https://githubstat-delta.vercel.app/api?username=Siddiq-Ahrais&amp;show_icons=true&amp;count_private=true&amp;hide_border=true&amp;hide_title=true&amp;bg_color=161B22&amp;text_color=F0F3F6&amp;title_color=FF6876&amp;icon_color=FF4B5C&amp;ring_color=FF4B5C&amp;card_width=650&amp;v=2" width="100%" alt="GitHub stars, commits, pull requests, issues, contributions and rank" />
 </div>
 
 <table>
   <tr>
     <td width="34%" align="center" valign="middle">
-      <img src="./phrolova-ascii.gif" width="160" alt="Phrolova portrait in rising red and grayscale ASCII characters" />
+      <img src="./phrolova-ascii.gif" width="82%" alt="Phrolova portrait in rising red and grayscale ASCII characters" />
     </td>
-    <td width="66%" valign="middle">
+    <td width="1600" valign="middle">
       <h3>Get in touch</h3>
       <p>I'd love to collaborate on games and everyday apps. Tell me what you're building.</p>
       <a href="https://ahmadraisulsiddiq.vercel.app"><img src="https://img.shields.io/badge/%E2%80%89-Portfolio-252930?style=flat-square&amp;labelColor=B93248" height="24" alt="Portfolio" /></a>
