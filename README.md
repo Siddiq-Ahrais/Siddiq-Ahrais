@@ -44,7 +44,8 @@ I build games and practical apps for everyday tasks, from tracking sales to repo
       <p>I'd love to collaborate on games and everyday apps. Tell me what you're building.</p>
       <a href="https://ahmadraisulsiddiq.vercel.app"><img src="https://img.shields.io/badge/%E2%80%89-Portfolio-252930?style=flat-square&amp;labelColor=B93248" height="24" alt="Portfolio" /></a>
       <a href="https://www.linkedin.com/in/ahmad-raisul-siddiq-36aa79292/"><img src="https://img.shields.io/badge/%E2%80%89-LinkedIn-252930?style=flat-square&amp;labelColor=B93248" height="24" alt="LinkedIn" /></a>
-      <a href="mailto:siddiqahrais@gmail.com"><img src="https://img.shields.io/badge/%E2%80%89-Email-252930?style=flat-square&amp;labelColor=B93248" height="24" alt="Email" /></a>
+      <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=siddiqahrais%40gmail.com"><img src="https://img.shields.io/badge/%E2%80%89-Gmail-252930?style=flat-square&amp;labelColor=B93248" height="24" alt="Gmail" /></a>
+      <a href="https://outlook.live.com/mail/0/deeplink/compose?to=siddiqahrais%40gmail.com"><img src="https://img.shields.io/badge/%E2%80%89-Outlook-252930?style=flat-square&amp;labelColor=B93248" height="24" alt="Outlook" /></a>
       <a href="https://discord.com/users/1532681707742957603"><img src="https://img.shields.io/badge/%E2%80%89-Discord-252930?style=flat-square&amp;labelColor=B93248" height="24" alt="Discord" /></a>
     </td>
   </tr>
