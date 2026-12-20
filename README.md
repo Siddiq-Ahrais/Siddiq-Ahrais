@@ -1,10 +1,6 @@
-<code>@Siddiq-Ahrais</code>
+## AKA DG. necro
 
-## Ahmad Raisul Siddiq
-
-**AKA DG. necro**
-
-I build games and tools for developers.
+I build games and practical apps for everyday tasks, from tracking sales to reporting school repairs.
 
 ### Selected projects
 
@@ -40,15 +36,16 @@ I build games and tools for developers.
 
 <table>
   <tr>
-    <td width="40%" valign="middle">
-      <img src="./phrolova-ascii.gif" width="100%" alt="Phrolova portrait in rising red and grayscale ASCII characters" />
+    <td width="34%" align="center" valign="middle">
+      <img src="./phrolova-ascii.gif" width="160" alt="Phrolova portrait in rising red and grayscale ASCII characters" />
     </td>
-    <td width="60%" valign="middle">
+    <td width="66%" valign="middle">
       <h3>Get in touch</h3>
-      <p>I'd love to collaborate on games and developer tools. Tell me what you're building.</p>
+      <p>I'd love to collaborate on games and everyday apps. Tell me what you're building.</p>
       <a href="https://ahmadraisulsiddiq.vercel.app"><img src="https://img.shields.io/badge/%E2%80%89-Portfolio-252930?style=flat-square&amp;labelColor=B93248" height="24" alt="Portfolio" /></a>
       <a href="https://www.linkedin.com/in/ahmad-raisul-siddiq-36aa79292/"><img src="https://img.shields.io/badge/%E2%80%89-LinkedIn-252930?style=flat-square&amp;labelColor=B93248" height="24" alt="LinkedIn" /></a>
-      <a href="mailto:siddiqahrais@gmail.com"><img src="https://img.shields.io/badge/%E2%80%89-Email-252930?style=flat-square&amp;labelColor=B93248" height="24" alt="Email" /></a>
+      <a href="mailto:siddiqahrais@gmail.com"><img src="https://img.shields.io/badge/%E2%80%89-Email-252930?style=flat-square&amp;labelColor=B93248" height="24" alt="Email" /></a><br>
+      Discord <code>siddiq.ahrais</code>
     </td>
   </tr>
 </table>
