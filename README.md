@@ -1,23 +1,54 @@
-<table>
-  <tr>
-    <td width="55%" valign="middle">
-      <code>@Siddiq-Ahrais</code>
-      <h1>Ahmad Raisul <br>Siddiq</h1>
-      <p>I build games and tools for developers.</p>
-      <a href="https://ahmadraisulsiddiq.vercel.app">Portfolio&nbsp;↗</a> &nbsp;
-      <a href="https://www.linkedin.com/in/ahmad-raisul-siddiq-36aa79292/">LinkedIn&nbsp;↗</a> &nbsp;
-      <a href="mailto:siddiqahrais@gmail.com">Email&nbsp;↗</a>
-    </td>
-    <td width="45%" align="center" valign="middle">
-      <img src="./phrolova-ascii.gif" width="100%" alt="Phrolova portrait in rising red and grayscale ASCII characters" />
-    </td>
-  </tr>
-</table>
+<code>@Siddiq-Ahrais</code>
+
+## Ahmad Raisul Siddiq
+
+**AKA DG. necro**
+
+I build games and tools for developers.
+
+### Selected projects
+
+<p>
+  <strong>Ever;Return</strong><br>
+  Build an eight-card deck and fight turn-based battles to help Danyu find his way home.<br>
+  <a href="https://rendysetiawan.itch.io/everreturn"><img src="https://img.shields.io/badge/%E2%80%89-View%20on%20itch.io-252930?style=flat-square&amp;labelColor=B93248" height="24" alt="View Ever;Return on itch.io" /></a>
+</p>
+
+<p>
+  <strong>SCOPE</strong><br>
+  Schools report damage with photos so local officials can verify and prioritize repairs.<br>
+  <a href="https://github.com/Siddiq-Ahrais/SCOPE"><img src="https://img.shields.io/badge/%E2%80%89-View%20on%20GitHub-252930?style=flat-square&amp;labelColor=B93248" height="24" alt="View SCOPE on GitHub" /></a>
+</p>
+
+<p>
+  <strong>MANJUNI</strong><br>
+  Small shops can record sales, track stock and calculate profit entirely offline.<br>
+  <a href="https://github.com/Siddiq-Ahrais/MANJUNI"><img src="https://img.shields.io/badge/%E2%80%89-View%20on%20GitHub-252930?style=flat-square&amp;labelColor=B93248" height="24" alt="View MANJUNI on GitHub" /></a>
+</p>
+
+<p>
+  <strong>DynateTyper</strong><br>
+  Save keyboard shortcuts in profiles and set a repeat interval for each one.<br>
+  <a href="https://github.com/Siddiq-Ahrais/DynateTyper"><img src="https://img.shields.io/badge/%E2%80%89-View%20on%20GitHub-252930?style=flat-square&amp;labelColor=B93248" height="24" alt="View DynateTyper on GitHub" /></a>
+</p>
 
 ### GitHub activity
 
 <div align="center">
   <img src="https://githubstat-delta.vercel.app/api?username=Siddiq-Ahrais&amp;show_icons=true&amp;count_private=true&amp;hide_border=true&amp;hide_title=true&amp;bg_color=161B22&amp;text_color=F0F3F6&amp;title_color=FF6876&amp;icon_color=FF4B5C&amp;ring_color=FF4B5C&amp;card_width=650&amp;v=2" alt="GitHub stars, commits, pull requests, issues, contributions and rank" />
-  <br/><br/>
-  <img src="./collab-text.svg" alt="Open to collaborate and learn together - feel free to reach out!" />
 </div>
+
+<table>
+  <tr>
+    <td width="40%" valign="middle">
+      <img src="./phrolova-ascii.gif" width="100%" alt="Phrolova portrait in rising red and grayscale ASCII characters" />
+    </td>
+    <td width="60%" valign="middle">
+      <h3>Get in touch</h3>
+      <p>I'd love to collaborate on games and developer tools. Tell me what you're building.</p>
+      <a href="https://ahmadraisulsiddiq.vercel.app"><img src="https://img.shields.io/badge/%E2%80%89-Portfolio-252930?style=flat-square&amp;labelColor=B93248" height="24" alt="Portfolio" /></a>
+      <a href="https://www.linkedin.com/in/ahmad-raisul-siddiq-36aa79292/"><img src="https://img.shields.io/badge/%E2%80%89-LinkedIn-252930?style=flat-square&amp;labelColor=B93248" height="24" alt="LinkedIn" /></a>
+      <a href="mailto:siddiqahrais@gmail.com"><img src="https://img.shields.io/badge/%E2%80%89-Email-252930?style=flat-square&amp;labelColor=B93248" height="24" alt="Email" /></a>
+    </td>
+  </tr>
+</table>
