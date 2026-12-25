@@ -14,6 +14,7 @@ I build games and practical apps for everyday tasks, from tracking sales to repo
   <strong>SCOPE</strong><br>
   Schools report damage with photos so local officials can verify and prioritize repairs.<br>
   <a href="https://github.com/Siddiq-Ahrais/SCOPE"><img src="https://img.shields.io/badge/%E2%80%89-View%20on%20GitHub-252930?style=flat-square&amp;labelColor=B93248" height="24" alt="View SCOPE on GitHub" /></a>
+  <a href="https://scope-six-rho.vercel.app"><img src="https://img.shields.io/badge/%E2%80%89-Live%20Demo-252930?style=flat-square&amp;labelColor=B93248" height="24" alt="SCOPE Live Demo" /></a>
 </p>
 
 <p>
@@ -42,7 +43,7 @@ I build games and practical apps for everyday tasks, from tracking sales to repo
     <td width="1600" valign="middle">
       <h3>Get in touch</h3>
       <p>I'd love to collaborate on games and everyday apps. Tell me what you're building.</p>
-      <a href="https://ahmadraisulsiddiq.vercel.app"><img src="https://img.shields.io/badge/%E2%80%89-Portfolio-252930?style=flat-square&amp;labelColor=B93248" height="24" alt="Portfolio" /></a>
+      <a href="https://riseul.pages.dev"><img src="https://img.shields.io/badge/%E2%80%89-Portfolio-252930?style=flat-square&amp;labelColor=B93248" height="24" alt="Portfolio" /></a>
       <a href="https://www.linkedin.com/in/ahmad-raisul-siddiq-36aa79292/"><img src="https://img.shields.io/badge/%E2%80%89-LinkedIn-252930?style=flat-square&amp;labelColor=B93248" height="24" alt="LinkedIn" /></a>
       <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=siddiqahrais%40gmail.com"><img src="https://img.shields.io/badge/%E2%80%89-Gmail-252930?style=flat-square&amp;labelColor=B93248" height="24" alt="Gmail" /></a>
       <a href="https://outlook.live.com/mail/0/deeplink/compose?to=siddiqahrais%40gmail.com"><img src="https://img.shields.io/badge/%E2%80%89-Outlook-252930?style=flat-square&amp;labelColor=B93248" height="24" alt="Outlook" /></a>
